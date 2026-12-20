@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "providers": {
+    "adsense": {
+      "enabled": false,
+      "publisherId": "",
+      "clientScriptEnabled": false,
+      "slots": {
+        "home_top": "",
+        "article_after_intro": "",
+        "article_mid": "",
+        "article_bottom": "",
+        "category_list": "",
+        "training": ""
+      }
+    },
+    "infolinks": {
+      "enabled": false,
+      "publisherId": "",
+      "scriptEnabled": false
+    }
+  },
+  "affiliate": {
+    "enabled": true,
+    "disclosure": "Certains liens de cette page peuvent être des liens affiliés. Si vous effectuez un achat par leur intermédiaire, l’EEG peut recevoir une commission, sans coût supplémentaire pour vous. Les recommandations restent sélectionnées selon leur pertinence pédagogique.",
+    "items": []
+  }
+}

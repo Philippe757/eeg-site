@@ -1,0 +1,451 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow"><title>Cours d’économétrie : la régression linéaire | École d’économie et gestion</title><meta name="description" content="Cours d’introduction à la régression linéaire, ses hypothèses, tests et applications."><link rel="canonical" href="https://ecoleeconomiegestion.com/articles/regression-lineaire-econometrie"><link rel="stylesheet" href="/assets/style.css"><link rel="icon" href="/assets/favicon.png"></head><body>
+<header class="site-header"><div class="container"><a href="/" class="logo">École d’économie et gestion</a><nav><a href="/">Accueil</a><a href="/articles/">Articles</a><a href="/formations.html">Formations</a><a href="/contact.html">Contact</a></nav></div></header>
+<main class="container article-content"><nav aria-label="Fil d’Ariane"><a href="/">Accueil</a> / <a href="/articles/">Articles</a> / Cours d’économétrie : la régression linéaire</nav><article><p class="eyebrow">Économétrie</p><h1>Cours d’économétrie : la régression linéaire</h1><p class="article-intro">Cours d’introduction à la régression linéaire, ses hypothèses, tests et applications.</p><h2>COURS D’ÉCONOMÉTRIE</h2>
+<h2>LA RÉGRESSION LINÉAIRE</h2>
+<h2>INTRODUCTION GÉNÉRALE</h2>
+<p>En économie, en finance et en gestion, il est fréquent de chercher à comprendre les relations qui existent entre plusieurs variables.</p>
+<p>Un économiste peut vouloir étudier la relation entre le revenu des ménages et leur consommation. Un gestionnaire peut chercher à mesurer l’effet des dépenses publicitaires sur les ventes d’une entreprise. Un analyste financier peut vouloir examiner la relation entre les investissements et les bénéfices.</p>
+<p>Cependant, observer que deux variables évoluent ensemble ne suffit pas pour mesurer précisément leur relation.</p>
+<p>C’est dans ce contexte qu’intervient la régression linéaire.</p>
+<p>La régression linéaire est une méthode statistique et économétrique qui permet de modéliser la relation entre une variable à expliquer et une ou plusieurs variables explicatives.</p>
+<h2>Elle permet notamment :</h2>
+<li>D’estimer une relation entre des variables ;</li>
+<li>De mesurer l’association entre une variable dépendante et une variable explicative ;</li>
+<li>D’évaluer la contribution statistique des variables explicatives ;</li>
+<li>De réaliser des prévisions ;</li>
+<li>De tester certaines hypothèses économiques.</li>
+<p>La régression linéaire constitue ainsi l’un des outils fondamentaux de l’économétrie.</p>
+<h2>CHAPITRE 1 : LES FONDEMENTS DE LA RÉGRESSION LINÉAIRE</h2>
+<p>Définition</p>
+<p>La régression linéaire est une méthode statistique qui permet d'estimer une relation linéaire dans les paramètres entre une variable dépendante et une ou plusieurs variables explicatives.</p>
+<p>Elle permet de déterminer comment la variation d’une variable explicative est associée à la variation moyenne de la variable expliquée, dans le cadre du modèle considéré.</p>
+<h2>Exemple :</h2>
+<p>Un économiste souhaite étudier la relation entre le revenu mensuel des ménages et leur consommation mensuelle.</p>
+<p>Il suppose que lorsque le revenu augmente, la consommation tend également à augmenter.</p>
+<p>La régression linéaire permet d’estimer cette relation à partir des observations disponibles.</p>
+<p>Les variables utilisées</p>
+<p>Dans un modèle de régression linéaire simple, on distingue une variable dépendante et une variable explicative.</p>
+<p>La variable dépendante (Y)</p>
+<p>La variable dépendante est celle que le chercheur souhaite expliquer ou prévoir.</p>
+<p>Elle est également appelée variable expliquée ou variable endogène dans le cadre du modèle.</p>
+<h2>Exemples :</h2>
+<li>La consommation des ménages ;</li>
+<li>Le chiffre d’affaires ;</li>
+<li>Le niveau de production ;</li>
+<li>Le bénéfice d’une entreprise ;</li>
+<li>Le taux de chômage.</li>
+<p>La variable indépendante (X)</p>
+<p>La variable indépendante est celle que le chercheur utilise pour expliquer statistiquement les variations de la variable dépendante.</p>
+<p>Elle est également appelée variable explicative.</p>
+<h2>Exemples :</h2>
+<li>Le revenu ;</li>
+<li>Le prix ;</li>
+<li>Les dépenses publicitaires ;</li>
+<li>Le niveau d’investissement ;</li>
+<li>Le nombre d’heures de formation.</li>
+<p>Attention : le fait de désigner une variable comme explicative ne signifie pas automatiquement qu’elle provoque les variations de l’autre variable. Une interprétation causale exige des hypothèses et une stratégie d’identification supplémentaires.</p>
+<p>Les différents types de régression linéaire</p>
+<p>On distingue principalement deux catégories.</p>
+<p>La régression linéaire simple</p>
+<p>Elle utilise une seule variable explicative.</p>
+<p>Exemple : expliquer la consommation des ménages par leur revenu.</p>
+<p>La régression linéaire multiple</p>
+<p>Elle utilise plusieurs variables explicatives.</p>
+<p>Exemple : expliquer la consommation des ménages par le revenu, le prix des biens, la taille du ménage et le niveau d’éducation.</p>
+<p>La régression multiple permet de tenir compte simultanément de plusieurs facteurs.</p>
+<h2>CHAPITRE 2 : LE MODÈLE DE RÉGRESSION LINÉAIRE SIMPLE</h2>
+<p>2.1. Présentation du modèle</p>
+<p>La régression linéaire simple repose sur une relation entre une variable dépendante et une variable explicative.</p>
+<h2>On distingue deux éléments :</h2>
+<li>La partie systématique, qui représente la relation modélisée ;</li>
+<li>Le terme d’erreur, qui représente les facteurs non pris en compte et les écarts aléatoires.</li>
+<h2>Le modèle théorique s’écrit :</h2>
+<p>Yᵢ = β₀ + β₁Xᵢ + εᵢ</p>
+<h2>Où :</h2>
+<li>Yᵢ : valeur de la variable dépendante pour l’observation i ;</li>
+<li>Xᵢ : valeur de la variable explicative ;</li>
+<li>β₀ : constante du modèle ;</li>
+<li>β₁ : coefficient directeur ;</li>
+<li>εᵢ : terme d’erreur ;</li>
+<li>i : indice de l’observation.</li>
+<p>2.2. La constante β₀</p>
+<p>La constante représente la valeur théorique de Y lorsque X est égal à zéro.</p>
+<p>Son interprétation économique dépend du contexte.</p>
+<p>Exemple : si l’on étudie le lien entre le revenu et la consommation, la constante représente la consommation prédite lorsque le revenu est nul.</p>
+<p>Cette interprétation peut être économiquement peu réaliste si les observations ne couvrent pas des revenus proches de zéro.</p>
+<p>2.3. Le coefficient directeur β₁</p>
+<p>Le coefficient directeur mesure la variation moyenne estimée de Y associée à une augmentation d’une unité de X, dans le modèle linéaire simple.</p>
+<h2>Exemple :</h2>
+<p>Si le coefficient estimé est égal à 0,75, cela signifie qu’une augmentation d’une unité de X est associée à une augmentation moyenne estimée de 0,75 unité de Y.</p>
+<p>L’interprétation dépend toujours des unités utilisées.</p>
+<p>2.4. Le terme d’erreur</p>
+<p>Le terme d’erreur représente les facteurs qui influencent Y mais qui ne sont pas explicitement inclus dans le modèle.</p>
+<h2>Dans l’étude de la consommation des ménages, ces facteurs peuvent comprendre :</h2>
+<li>Les préférences individuelles ;</li>
+<li>La taille du ménage ;</li>
+<li>Le patrimoine ;</li>
+<li>L’accès au crédit ;</li>
+<li>Les anticipations ;</li>
+<li>Les circonstances particulières.</li>
+<p>Le terme d’erreur rappelle qu’une variable explicative ne suffit généralement pas à expliquer parfaitement un phénomène économique.</p>
+<h2>CHAPITRE 3 : LA DROITE DE RÉGRESSION ET LA MÉTHODE DES MOINDRES CARRÉS ORDINAIRES</h2>
+<p>3.1. La droite de régression</p>
+<p>Après estimation des coefficients, on obtient une droite de régression qui représente la relation linéaire estimée entre X et Y.</p>
+<p>Cette droite permet de calculer les valeurs prédites de Y pour différentes valeurs de X.</p>
+<p>Elle constitue une approximation de la relation observée dans les données.</p>
+<p>3.2. La méthode des moindres carrés ordinaires (MCO)</p>
+<p>La méthode des moindres carrés ordinaires est une méthode d’estimation des coefficients du modèle linéaire.</p>
+<p>Son principe consiste à choisir les coefficients qui minimisent la somme des carrés des résidus.</p>
+<p>Un résidu est la différence, pour une observation de l'échantillon, entre la valeur observée de Y et sa valeur ajustée par le modèle estimé.</p>
+<h2>Pour chaque observation :</h2>
+<p>Résidu = Valeur observée – Valeur prédite</p>
+<p>Les MCO choisissent les coefficients qui minimisent la somme des carrés des résidus sur l'échantillon.</p>
+<p>Cette méthode est largement utilisée en économétrie parce qu’elle possède des propriétés intéressantes lorsque certaines hypothèses statistiques sont respectées.</p>
+<p>3.3. Visualisation de la régression linéaire</p>
+<p>Le graphique ci-dessous permet d’observer comment une droite de régression est ajustée aux données et comment les résidus représentent les écarts verticaux entre les observations et les valeurs prédites.</p>
+<p>3.4. Les formules d’estimation</p>
+<p>Dans le cas d’une régression linéaire simple, le coefficient directeur estimé est obtenu à partir de la covariance entre X et Y et de la variance de X.</p>
+<h2>On peut l’écrire :</h2>
+<p>B₁ = Cov(X,Y) / Var(X)</p>
+<h2>La constante estimée est ensuite déterminée par :</h2>
+<p>B₀ = Ȳ − b₁X̄</p>
+<h2>Où :</h2>
+<li>b₁ : coefficient directeur estimé ;</li>
+<li>b₀ : constante estimée ;</li>
+<li>Cov(X,Y) : covariance entre X et Y ;</li>
+<li>Var(X) : variance de X ;</li>
+<li>X̄ : moyenne de X ;</li>
+<li>Ȳ : moyenne de Y.</li>
+<p>La droite de régression estimée permet ensuite de calculer les valeurs prédites.</p>
+<h2>CHAPITRE 4 : EXEMPLE CHIFFRÉ DE RÉGRESSION LINÉAIRE SIMPLE</h2>
+<p>4.1. Présentation du problème</p>
+<p>Une entreprise située à une ville souhaite étudier la relation entre ses dépenses publicitaires mensuelles et son chiffre d’affaires.</p>
+<h2>Elle collecte les données fictives suivantes :</h2>
+<p>Mois| Dépenses publicitaires (X), en centaines de USD| Chiffre d’affaires (Y), en milliers de USD</p>
+<p>Janvier| 1| 3</p>
+<p>Février| 2| 5</p>
+<p>Mars| 3| 7</p>
+<p>Avril| 4| 9</p>
+<p>Mai| 5| 11</p>
+<p>L’objectif est d’estimer la relation entre les dépenses publicitaires et le chiffre d’affaires.</p>
+<p>4.2. Calcul des moyennes</p>
+<h2>Moyenne de X :</h2>
+<h2>X̄ = (1 + 2 + 3 + 4 + 5) / 5</h2>
+<h2>X̄ = 15 / 5</h2>
+<h2>X̄ = 3</h2>
+<h2>Moyenne de Y :</h2>
+<h2>Ȳ = (3 + 5 + 7 + 9 + 11) / 5</h2>
+<h2>Ȳ = 35 / 5</h2>
+<h2>Ȳ = 7</h2>
+<p>4.3. Calcul du coefficient directeur</p>
+<h2>On construit le tableau suivant :</h2>
+<h2>X| Y| X – X̄| Y − Ȳ| (X – X̄)(Y − Ȳ)| (X – X̄)²</h2>
+<p>1| 3| -2| -4| 8| 4</p>
+<p>2| 5| -1| -2| 2| 1</p>
+<p>3| 7| 0| 0| 0| 0</p>
+<p>4| 9| 1| 2| 2| 1</p>
+<p>5| 11| 2| 4| 8| 4</p>
+<p>Total| | 0| 0| 20| 10</p>
+<h2>Le coefficient directeur est :</h2>
+<h2>B₁ = 20 / 10</h2>
+<h2>B₁ = 2</h2>
+<p>4.4. Calcul de la constante</p>
+<p>B₀ = Ȳ − b₁X̄</p>
+<h2>B₀ = 7 – (2 × 3)</h2>
+<h2>B₀ = 1</h2>
+<p>4.5. Présentation de la droite estimée</p>
+<h2>Le modèle estimé est donc :</h2>
+<h2>Ŷ = 1 + 2X</h2>
+<h2>Interprétation :</h2>
+<li>La constante estimée est égale à 1.</li>
+<li>Le coefficient directeur est égal à 2.</li>
+<p>Puisque X est exprimé en centaines de USD et Y en milliers de USD, une augmentation des dépenses publicitaires de 100 USD est associée, dans cet exemple, à une augmentation moyenne estimée du chiffre d’affaires de 2 000 USD.</p>
+<p>Il s’agit ici d’une relation illustrée par des données fictives. Elle ne permet pas de conclure que les dépenses publicitaires provoquent nécessairement cette augmentation du chiffre d’affaires.</p>
+<p>4.6. Faire une prévision</p>
+<p>Supposons que l’entreprise envisage de dépenser 600 USD en publicité.</p>
+<h2>Puisque X est exprimé en centaines de USD :</h2>
+<h2>X = 6</h2>
+<h2>On remplace X par 6 dans le modèle estimé :</h2>
+<h2>Ŷ = 1 + 2(6)</h2>
+<h2>Ŷ = 1 + 12</h2>
+<p>Ŷ = 13 milliers de USD</p>
+<p>Le chiffre d’affaires prédit est donc de 13 000 USD.</p>
+<p>Cette prévision repose sur la relation estimée et suppose que le comportement observé reste pertinent pour cette nouvelle valeur de X.</p>
+<h2>CHAPITRE 5 : LA QUALITÉ D’AJUSTEMENT DU MODÈLE</h2>
+<p>Estimer une droite ne suffit pas. Il faut également évaluer dans quelle mesure le modèle représente les données observées.</p>
+<p>5.1. Le coefficient de détermination R²</p>
+<p>Dans le cas usuel d'une régression estimée avec constante, le coefficient de détermination R² mesure la part de la variation totale de Y, dans l'échantillon, associée à l'ajustement du modèle.</p>
+<p>Dans une régression linéaire simple avec constante, il est compris entre 0 et 1.</p>
+<p>On peut l’exprimer en pourcentage.</p>
+<h2>Exemple :</h2>
+<p>Si R² = 0,80, cela signifie que 80 % de la variation observée de Y est expliquée statistiquement par le modèle, tandis que 20 % ne l’est pas.</p>
+<p>Attention : un R² élevé ne prouve pas une relation causale et ne garantit pas que le modèle soit correctement spécifié.</p>
+<p>5.2. La corrélation et la régression</p>
+<p>La corrélation mesure l’intensité et le sens de l’association linéaire entre deux variables.</p>
+<p>La régression permet, quant à elle, de modéliser une relation dans laquelle une variable est considérée comme dépendante et l’autre comme explicative.</p>
+<p>La corrélation ne permet pas, à elle seule, d’établir une causalité.</p>
+<h2>Exemple :</h2>
+<p>On peut observer une corrélation entre le niveau de revenu et les dépenses de consommation. Cependant, pour déterminer l’effet causal du revenu sur la consommation, il faut également tenir compte d’autres facteurs et des conditions d’identification.</p>
+<p>5.3. Les résidus</p>
+<p>Les résidus sont les différences entre les valeurs observées et les valeurs prédites.</p>
+<h2>Ils permettent notamment :</h2>
+<li>D’évaluer les erreurs de prédiction ;</li>
+<li>De rechercher des observations atypiques ;</li>
+<li>De détecter certaines formes de mauvaise spécification ;</li>
+<li>De vérifier certaines hypothèses du modèle.</li>
+<p>Un modèle satisfaisant ne doit pas nécessairement avoir des résidus nuls. Il doit surtout présenter des résidus compatibles avec les hypothèses retenues.</p>
+<h2>CHAPITRE 6 : LES HYPOTHÈSES CLASSIQUES DU MODÈLE LINÉAIRE</h2>
+<p>Pour que les estimations par les MCO possèdent les propriétés statistiques attendues, plusieurs hypothèses sont importantes.</p>
+<p>6.1. Linéarité dans les paramètres</p>
+<p>Le modèle doit être linéaire par rapport aux coefficients à estimer.</p>
+<p>Cela ne signifie pas nécessairement que toutes les variables doivent apparaître sous une forme simple : certaines transformations peuvent être utilisées tout en conservant la linéarité dans les paramètres.</p>
+<p>6.2. Absence de colinéarité parfaite</p>
+<p>Dans une régression multiple, aucune variable explicative ne doit être une combinaison linéaire parfaite des autres variables explicatives.</p>
+<p>Sinon, les coefficients ne peuvent pas être estimés séparément.</p>
+<p>6.3. Espérance conditionnelle nulle de l’erreur</p>
+<p>Une hypothèse fondamentale est que le terme d’erreur possède une espérance conditionnelle nulle compte tenu des variables explicatives.</p>
+<p>Cette hypothèse, formulée comme E(εᵢ | Xᵢ) = 0, joue un rôle central dans l'absence de biais conditionnelle des estimateurs MCO, sous les autres conditions requises.</p>
+<p>Elle peut notamment être violée en présence de variables omises corrélées avec les variables explicatives, d'erreurs de mesure ou de causalité simultanée.</p>
+<p>6.4. Homoscédasticité</p>
+<p>L’homoscédasticité signifie que la variance conditionnelle du terme d’erreur est constante.</p>
+<p>Lorsque cette variance varie selon les observations, on parle d’hétéroscédasticité.</p>
+<p>L’hétéroscédasticité peut rendre les erreurs-types classiques incorrectes. On peut notamment utiliser des erreurs-types robustes pour améliorer l’inférence statistique.</p>
+<p>6.5. Absence d’autocorrélation des erreurs</p>
+<p>Dans les données temporelles, les erreurs peuvent être corrélées d’une période à l’autre.</p>
+<p>Cette situation est appelée autocorrélation.</p>
+<p>Elle peut affecter la précision des estimations de variance et des tests statistiques.</p>
+<p>Normalité des erreurs</p>
+<p>La normalité des erreurs est parfois retenue pour faciliter certains tests statistiques dans les petits échantillons.</p>
+<p>Elle n’est cependant pas nécessaire pour obtenir les propriétés fondamentales des MCO sous les hypothèses appropriées.</p>
+<h2>CHAPITRE 7 : LA RÉGRESSION LINÉAIRE MULTIPLE</h2>
+<p>7.1. Définition</p>
+<p>La régression linéaire multiple est une extension de la régression simple.</p>
+<p>Elle permet d’expliquer une variable dépendante à partir de plusieurs variables explicatives.</p>
+<h2>Exemple :</h2>
+<h2>Une entreprise souhaite expliquer son chiffre d’affaires en fonction :</h2>
+<li>Des dépenses publicitaires ;</li>
+<li>Du nombre de commerciaux ;</li>
+<li>Du prix de vente ;</li>
+<li>Du nombre de points de distribution.</li>
+<h2>Le modèle théorique s’écrit :</h2>
+<p>Yᵢ = β₀ + β₁X₁ᵢ + β₂X₂ᵢ + β₃X₃ᵢ + εᵢ</p>
+<h2>Dans cet exemple :</h2>
+<li>Y : chiffre d’affaires ;</li>
+<li>X₁ : dépenses publicitaires ;</li>
+<li>X₂ : nombre de commerciaux ;</li>
+<li>X₃ : nombre de points de distribution ;</li>
+<li>β₀ : constante ;</li>
+<li>β₁, β₂ et β₃ : coefficients à estimer ;</li>
+<li>ε : terme d’erreur.</li>
+<p>7.2. Interprétation des coefficients</p>
+<p>Dans une régression multiple, chaque coefficient mesure la variation moyenne estimée de Y associée à une augmentation d’une unité de la variable explicative correspondante, les autres variables du modèle étant maintenues constantes.</p>
+<p>Cette précision est essentielle.</p>
+<h2>Exemple :</h2>
+<p>Si le coefficient associé aux dépenses publicitaires est égal à 2, cela signifie qu’une augmentation d’une unité de ces dépenses est associée à une augmentation moyenne estimée de 2 unités de Y, toutes les autres variables incluses dans le modèle étant constantes.</p>
+<p>7.3. Intérêt de la régression multiple</p>
+<h2>Elle permet :</h2>
+<li>De prendre en compte plusieurs facteurs ;</li>
+<li>De réduire certains biais liés à l’omission de variables pertinentes ;</li>
+<li>D’étudier les effets conditionnels ;</li>
+<li>D’améliorer éventuellement les prévisions ;</li>
+<li>De mieux représenter certains phénomènes économiques complexes.</li>
+<p>Cependant, l’ajout de variables ne garantit pas automatiquement une meilleure qualité scientifique du modèle. Les variables doivent être pertinentes et correctement mesurées.</p>
+<h2>CHAPITRE 8 : LES TESTS STATISTIQUES EN RÉGRESSION</h2>
+<p>L’estimation des coefficients doit être complétée par une analyse statistique.</p>
+<p>8.1. Le test de Student</p>
+<p>Le test de Student permet notamment de vérifier si un coefficient de régression est statistiquement différent d’une valeur donnée, souvent zéro.</p>
+<h2>On formule généralement :</h2>
+<p>H₀ : β₁ = 0</p>
+<p>H₁ : β₁ ≠ 0</p>
+<p>Si l’hypothèse nulle est rejetée au seuil retenu, on conclut que le coefficient est statistiquement différent de zéro selon le modèle et les hypothèses du test.</p>
+<p>8.2. La p-valeur</p>
+<p>La p-valeur mesure, sous l’hypothèse nulle et les hypothèses du test, la probabilité d’obtenir une statistique de test au moins aussi extrême que celle observée.</p>
+<p>Elle ne représente pas la probabilité que l’hypothèse nulle soit vraie.</p>
+<p>Une p-valeur inférieure à 0,05 conduit souvent au rejet de l’hypothèse nulle au seuil de 5 %, si ce seuil a été choisi à l’avance et si le test est correctement spécifié.</p>
+<p>8.3. Le test de Fisher</p>
+<p>Le test de Fisher, ou test F, permet notamment de tester la significativité globale d’un modèle de régression.</p>
+<p>Dans une régression multiple, il peut servir à vérifier si les coefficients de plusieurs variables explicatives sont conjointement égaux à zéro.</p>
+<p>8.4. La significativité statistique et l’importance économique</p>
+<p>Un résultat statistiquement significatif n’est pas nécessairement important sur le plan économique.</p>
+<h2>Il faut distinguer :</h2>
+<li>La significativité statistique ;</li>
+<li>L’ampleur de l’effet estimé ;</li>
+<li>La pertinence économique ;</li>
+<li>La qualité des données ;</li>
+<li>La crédibilité de l’interprétation causale.</li>
+<p>Un coefficient peut être statistiquement significatif tout en représentant un effet économiquement faible.</p>
+<h2>CHAPITRE 9 : LES LIMITES DE LA RÉGRESSION LINÉAIRE</h2>
+<p>La régression linéaire est un outil puissant, mais elle présente plusieurs limites.</p>
+<p>9.1. Les variables omises</p>
+<p>Si une variable importante influence Y et qu’elle est corrélée avec une variable explicative incluse dans le modèle, son omission peut entraîner un biais dans les coefficients estimés.</p>
+<p>Exemple : étudier la consommation en fonction du revenu sans tenir compte du patrimoine peut conduire à une interprétation incomplète.</p>
+<p>9.2. La causalité inverse</p>
+<p>Il arrive que X influence Y, mais que Y influence également X.</p>
+<p>Exemple : les dépenses publicitaires peuvent influencer les ventes, mais une entreprise qui réalise davantage de ventes peut également décider d’augmenter son budget publicitaire.</p>
+<p>Il devient alors difficile de déterminer le sens de la causalité.</p>
+<p>9.3. Les erreurs de mesure</p>
+<p>Des données incorrectes ou imprécises peuvent affecter les estimations.</p>
+<p>Exemple : des déclarations de revenus inexactes peuvent fausser l’analyse de la relation entre revenu et consommation.</p>
+<p>9.4. Les valeurs extrêmes</p>
+<p>Certaines observations très éloignées des autres peuvent influencer fortement la droite de régression.</p>
+<p>Il faut donc identifier les valeurs atypiques et examiner leur origine avant de décider de leur traitement.</p>
+<p>9.5. La mauvaise spécification du modèle</p>
+<p>Un modèle peut être mal construit lorsqu’il omet des variables pertinentes, utilise une forme fonctionnelle inadaptée ou repose sur des hypothèses non respectées.</p>
+<p>La qualité d’une analyse dépend donc autant de la construction du modèle que du calcul des coefficients.</p>
+<h2>CHAPITRE 10 : LES APPLICATIONS DE LA RÉGRESSION LINÉAIRE EN ÉCONOMIE ET EN GESTION</h2>
+<p>10.1. En économie</p>
+<h2>La régression linéaire peut être utilisée pour étudier :</h2>
+<li>La relation entre revenu et consommation ;</li>
+<li>La relation entre prix et demande ;</li>
+<li>La relation entre investissement et croissance ;</li>
+<li>La relation entre dépenses publiques et activité économique ;</li>
+<li>Les déterminants du chômage ;</li>
+<li>Les facteurs associés à la pauvreté.</li>
+<p>Elle permet d’analyser des relations empiriques à partir de données économiques.</p>
+<p>10.2. En finance</p>
+<h2>Elle peut servir à étudier :</h2>
+<li>La relation entre rendement d’un actif et rendement du marché ;</li>
+<li>Les facteurs associés à la rentabilité ;</li>
+<li>Les déterminants des dépenses financières ;</li>
+<li>L’évolution de certains indicateurs de risque.</li>
+<p>10.3. En marketing</p>
+<h2>Elle peut permettre d’étudier :</h2>
+<li>L’association entre dépenses publicitaires et ventes ;</li>
+<li>L’effet des prix sur les quantités demandées ;</li>
+<li>La relation entre satisfaction et fidélisation ;</li>
+<li>Les facteurs associés à l’acquisition de nouveaux clients.</li>
+<p>10.4. En gestion des ressources humaines</p>
+<h2>Elle peut servir à analyser :</h2>
+<li>La relation entre formation et productivité ;</li>
+<li>L’association entre rémunération et satisfaction ;</li>
+<li>Les facteurs liés à l’absentéisme ;</li>
+<li>La relation entre expérience professionnelle et salaire.</li>
+<h2>Un chercheur peut utiliser la régression linéaire pour étudier, par exemple :</h2>
+<li>La relation entre le revenu des ménages et leurs dépenses de consommation ;</li>
+<li>La relation entre les investissements publics et certains indicateurs de production ;</li>
+<li>Les facteurs associés à l’évolution du chômage ;</li>
+<li>La relation entre le crédit accordé aux entreprises et leur niveau d’activité.</li>
+<p>Il devra toutefois veiller à la qualité des données, à leur comparabilité, aux changements de méthode statistique et aux particularités de l’économie étudiée.</p>
+<h2>CHAPITRE 11 : INITIATION À L’UTILISATION DES LOGICIELS</h2>
+<p>La régression linéaire peut être estimée à l’aide de plusieurs logiciels.</p>
+<p>11.1. Microsoft Excel</p>
+<h2>Excel permet de réaliser une première analyse à l’aide :</h2>
+<li>Des graphiques de dispersion ;</li>
+<li>De la courbe de tendance ;</li>
+<li>De l’équation de régression ;</li>
+<li>Du coefficient de détermination ;</li>
+<li>De l’outil d’analyse des données.</li>
+<p>Il est particulièrement utile pour les exercices introductifs.</p>
+<p>11.2. Stata</p>
+<p>Stata est largement utilisé en économétrie et en analyse des données.</p>
+<h2>Exemple de commande :</h2>
+<p>« regress consommation revenu »</p>
+<p>Cette commande estime une régression de la consommation sur le revenu, à condition que les variables existent dans la base de données.</p>
+<h2>11.3. R</h2>
+<p>R est un langage de programmation statistique.</p>
+<h2>Exemple :</h2>
+<p>« modele &lt;- lm(consommation ~ revenu, data = donnees) »</p>
+<p>« summary(modele) »</p>
+<p>La première instruction estime le modèle et la seconde affiche les résultats statistiques.</p>
+<p>11.4. Python</p>
+<p>Python permet également d’effectuer des analyses économétriques.</p>
+<h2>Exemple avec la bibliothèque statsmodels :</h2>
+<p>« import statsmodels.formula.api as smf »</p>
+<p>« modele = smf.ols(« consommation ~ revenu », data=donnees).fit() »</p>
+<p>« print(modele.summary()) »</p>
+<p>Ces logiciels facilitent les calculs, mais ne remplacent pas le raisonnement économique. Le chercheur doit toujours savoir pourquoi il choisit ses variables et comment interpréter les résultats.</p>
+<h2>CHAPITRE 12 : EXERCICES D’APPLICATION ET CORRECTIONS</h2>
+<p>Exercice 1 : Compréhension des notions</p>
+<p>Une entreprise souhaite étudier la relation entre le nombre de commerciaux et son chiffre d’affaires.</p>
+<h2>Questions :</h2>
+<h2>1. Quelle est la variable dépendante ?</h2>
+<h2>2. Quelle est la variable explicative ?</h2>
+<h2>3. Quel type de régression peut-on utiliser si une seule variable explicative est retenue ?</h2>
+<p>Correction</p>
+<p>1. La variable dépendante est le chiffre d’affaires.</p>
+<p>2. La variable explicative est le nombre de commerciaux.</p>
+<p>3. On peut utiliser une régression linéaire simple, si une relation linéaire est une approximation pertinente.</p>
+<p>Exercice 2 : Interprétation d’un modèle</p>
+<h2>Un économiste estime le modèle suivant :</h2>
+<p>Consommation = 100 + 0,75 × Revenu</p>
+<h2>Questions :</h2>
+<p>1. Interprétez la constante.</p>
+<p>2. Interprétez le coefficient du revenu.</p>
+<p>3. Calculez la consommation prédite lorsque le revenu est égal à 1 000.</p>
+<p>Correction</p>
+<p>1. La constante estimée est égale à 100. Elle représente la consommation prédite lorsque le revenu est nul, selon le modèle.</p>
+<p>2. Une augmentation d’une unité du revenu est associée à une augmentation moyenne estimée de 0,75 unité de consommation.</p>
+<p>3. Consommation prédite = 100 + (0,75 × 1 000) = 850.</p>
+<p>La consommation prédite est donc de 850 unités monétaires, si les unités du modèle sont cohérentes.</p>
+<p>Exercice 3 : Calcul d’une régression simple</p>
+<h2>On dispose des observations suivantes :</h2>
+<h2>X| Y</h2>
+<p>1| 2</p>
+<p>2| 4</p>
+<p>3| 6</p>
+<p>4| 8</p>
+<h2>Questions :</h2>
+<p>1. Calculez les moyennes de X et de Y.</p>
+<p>2. Déterminez le coefficient directeur.</p>
+<p>3. Déterminez la constante.</p>
+<p>4. Écrivez la droite de régression estimée.</p>
+<p>5. Calculez la valeur prédite lorsque X = 5.</p>
+<p>Correction</p>
+<h2>Moyenne de X :</h2>
+<h2>X̄ = (1 + 2 + 3 + 4) / 4 = 2,5.</h2>
+<h2>Moyenne de Y :</h2>
+<h2>Ȳ = (2 + 4 + 6 + 8) / 4 = 5.</h2>
+<h2>Calcul du coefficient directeur :</h2>
+<p>Les écarts à la moyenne donnent une somme des produits croisés égale à 10 et une somme des carrés des écarts de X égale à 5.</p>
+<h2>B₁ = 10 / 5 = 2.</h2>
+<h2>Calcul de la constante :</h2>
+<h2>B₀ = 5 – (2 × 2,5) = 0.</h2>
+<h2>Droite estimée :</h2>
+<h2>Ŷ = 2X.</h2>
+<h2>Pour X = 5 :</h2>
+<h2>Ŷ = 2 × 5 = 10.</h2>
+<p>La valeur prédite est donc 10.</p>
+<p>Exercice 4 : Interprétation du coefficient de détermination</p>
+<p>Un modèle de régression présente un coefficient de détermination R² égal à 0,65.</p>
+<h2>Question :</h2>
+<h2>Que signifie ce résultat ?</h2>
+<p>Correction</p>
+<p>Le modèle explique statistiquement 65 % de la variation observée de la variable dépendante dans l’échantillon considéré.</p>
+<p>Les 35 % restants ne sont pas expliqués par le modèle.</p>
+<p>Ce résultat ne prouve ni une relation causale ni la validité de toutes les hypothèses économétriques.</p>
+<h2>CHAPITRE 13 : QUESTIONS DE RÉVISION</h2>
+<p>1. Définissez la régression linéaire.</p>
+<h2>2. Quelle différence existe-t-il entre une variable dépendante et une variable indépendante ?</h2>
+<h2>3. Quelle différence existe-t-il entre une régression simple et une régression multiple ?</h2>
+<h2>4. Quel est le rôle du coefficient directeur ?</h2>
+<h2>5. Que représente la constante ?</h2>
+<h2>6. Qu’est-ce que le terme d’erreur ?</h2>
+<p>7. Expliquez le principe de la méthode des moindres carrés ordinaires.</p>
+<h2>8. Qu’est-ce qu’un résidu ?</h2>
+<h2>9. Que mesure le coefficient de détermination R² ?</h2>
+<h2>10. Quelle différence existe-t-il entre corrélation et régression ?</h2>
+<h2>11. Que signifie l’homoscédasticité ?</h2>
+<h2>12. Qu’est-ce que l’hétéroscédasticité ?</h2>
+<h2>13. À quoi sert le test de Student ?</h2>
+<h2>14. À quoi sert le test de Fisher ?</h2>
+<h2>15. Pourquoi une p-valeur faible ne prouve-t-elle pas une relation causale ?</h2>
+<h2>16. Qu’est-ce qu’un biais de variable omise ?</h2>
+<p>17. Expliquez le problème de causalité inverse.</p>
+<p>18. Citez trois domaines d’application de la régression linéaire.</p>
+<h2>19. Quels sont les principaux logiciels utilisés en économétrie ?</h2>
+<h2>20. Pourquoi faut-il vérifier la qualité des données avant d’estimer un modèle ?</h2>
+<h2>CONCLUSION GÉNÉRALE</h2>
+<p>La régression linéaire est un outil fondamental de l’analyse statistique et économétrique. Elle permet d’étudier les relations entre les variables, d’estimer des coefficients, de mesurer la qualité d’ajustement d’un modèle et de réaliser des prévisions.</p>
+<p>Elle occupe une place importante dans les sciences économiques, la finance, le marketing, la gestion et la recherche scientifique.</p>
+<p>Toutefois, son utilisation exige de la rigueur. Un coefficient estimé ne doit pas être interprété automatiquement comme un effet causal. Il faut tenir compte des hypothèses du modèle, de la qualité des données, des variables omises et des éventuels problèmes de spécification.</p>
+<p>Pour un économiste, maîtriser la régression linéaire ne consiste donc pas uniquement à savoir effectuer des calculs. Il faut également savoir construire un modèle pertinent, interpréter les résultats et en reconnaître les limites.</p>
+<p>À retenir : la régression linéaire transforme des observations statistiques en un modèle permettant d’analyser et de prévoir une relation entre des variables, sous des hypothèses clairement définies.</p>
+<h2>RÉFÉRENCES BIBLIOGRAPHIQUES</h2>
+<p>1. Gujarati, D. N. &amp; Porter, D. C. (2009). Basic Econometrics. McGraw-Hill.</p>
+<p>2. Wooldridge, J. M. (2016). Introductory Econometrics : A Modern Approach. Cengage Learning.</p>
+<p>3. Stock, J. H. &amp; Watson, M. W. (2019). Introduction to Econometrics. Pearson.</p>
+<p>4. Greene, W. H. (2018). Econometric Analysis. Pearson.</p>
+<p>5. Maddala, G. S. (2001). Introduction to Econometrics. Wiley.</p>
+<p>6. Montgomery, D. C., Peck, E. A. &amp; Vining, G. G. (2012). Introduction to Linear Regression Analysis. Wiley.</p><p class="source-note">Contenu extrait du document pédagogique de l’École d’économie et de gestion.</p></article></main>
+<footer class="site-footer"><div class="container"><a href="/">École d’économie et gestion</a> · <a href="/contact.html">Contact</a></div></footer><script src="/assets/monetization.js" defer></script>
+</body></html>
